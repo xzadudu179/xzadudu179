@@ -15,7 +15,7 @@
   <img alt="C++" height="25em"  src="https://img.shields.io/badge/C%2B%2B-19BBD3?style=for-the-badge&logo=c%2B%2B&logoColor=fff">
   <img alt="C-Sharp" height="25em" src="https://img.shields.io/badge/C--sharp-%234088FB?style=for-the-badge&logo=.NET&logoColor=fff"">
   <img alt="Python" height="25em"  src="https://img.shields.io/badge/Python-%233E4BD2?style=for-the-badge&logo=python&logoColor=fff">
-  <img alt="Kotlin" height="25em"  src="https://img.shields.io/badge/Kotlin-5A3AFA?style=for-the-badge&logo=kotlin&logoColor=fff">
+  <img alt="Go" height="25em"  src="https://img.shields.io/badge/Go-5A3AFA?style=for-the-badge&logo=go&logoColor=fff">
   <img alt="React" height="25em" src="https://img.shields.io/badge/React-744BE1?style=for-the-badge&logo=React&logoColor=%23FFF">
 </div>
 
